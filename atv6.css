@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f3e8ff;
+  color: #831843;
+}
+
+#caixa {
+  width: 150px;
+  height: 150px;
+  background-color: gray;
+  margin: 20px auto;
+}
+
+button {
+  padding: 10px 16px;
+  cursor: pointer;
+  background-color: #f472b6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  margin: 4px;
+}
